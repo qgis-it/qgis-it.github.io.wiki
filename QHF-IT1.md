@@ -10,6 +10,7 @@ Ci sarà spazio per chi vuole:
 * presentare il proprio lavoro
 * chiedere e dare consigli
 * fare proposte di collaborazione
+* collaborazione/gemellaggio/sponsorizzazioni con Archeoimprese (http://www.archeoimprese.it/)
 * e altro che non immagino qui ed ora.
 
 Ai partecipanti verranno dati Prodigiosi Gadgets QGIS ;)
