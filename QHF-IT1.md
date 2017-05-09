@@ -64,6 +64,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 1. Enzo Cocca 10:00 - 18:00, Napoli
 1. Enrico Ferreguti 10:00-18:00, Padova
 1. Matteo Ghetta 10:00-18:00, Brunico (BZ)
+1. Pierluigi De Rosa 10:00-18:00, Perugia
 
 ## Cosa serve
 
