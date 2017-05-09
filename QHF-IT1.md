@@ -40,6 +40,7 @@ Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di segu
 * QGIS Bug Squashing Party, sulla falsariga di https://wiki.debian.org/BSP
 * Luca Mandolesi: collaborazione/gemellaggio/sponsorizzazioni con Archeoimprese (http://www.archeoimprese.it/)
 * Luca Mandolesi: pyArchInit, plugin per l'archeologia e la sua community Una_Quantum inc. Prospettive, sviluppi, futuro.
+* Matteo Ghetta: Processing test, stato dei test, difficoltà riscontrate, futuri sviluppi.
 
 ## Cibo
 
