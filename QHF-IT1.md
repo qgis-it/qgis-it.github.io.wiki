@@ -65,6 +65,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 1. Enrico Ferreguti 10:00-18:00, Padova
 1. Matteo Ghetta 10:00-18:00, Brunico (BZ)
 1. Pierluigi De Rosa 10:00-18:00, Perugia
+1. Luca Lanteri 10:00-18:00, Torino
+1. Rocco Pispico 10:00-18:00, Torino
 
 ## Cosa serve
 
