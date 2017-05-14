@@ -67,6 +67,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 1. Pierluigi De Rosa 10:00-18:00, Perugia
 1. Luca Lanteri 10:00-18:00, Torino
 1. Rocco Pispico 10:00-18:00, Torino
+1. Federico Gianoli 11:00 - 16:00, Padova
 
 ## Cosa serve
 
