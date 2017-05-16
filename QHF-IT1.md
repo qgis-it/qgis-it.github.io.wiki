@@ -41,6 +41,7 @@ Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di segu
 * Luca Mandolesi: collaborazione/gemellaggio/sponsorizzazioni con Archeoimprese (http://www.archeoimprese.it/)
 * Luca Mandolesi: pyArchInit, plugin per l'archeologia e la sua community Una_Quantum inc. Prospettive, sviluppi, futuro.
 * Matteo Ghetta: Processing test, stato dei test, difficoltà riscontrate, futuri sviluppi.
+* Matteo Ghetta: DataPlotly, un plugin per creare semplici e potenti grafici interattivi in stile D3 (https://d3js.org/)
 
 ## Cibo
 
