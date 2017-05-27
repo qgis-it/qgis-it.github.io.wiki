@@ -36,11 +36,11 @@ Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di segu
 * Stefano Campus e Matteo Ghetta: stato della traduzione della GUI
 * Enrico Ferreguti: GooGIS, un plugin per la condivisione di dati geografici ed il lavoro di gruppo in cloud
 * Enrico Ferreguti: go2mapillary, plugin per QGIS3
-* QGIS-IT ed istituzioni: Casi studio di soluzioni Open Source e diffusione di buone prassi
-* QGIS Bug Squashing Party, sulla falsariga di https://wiki.debian.org/BSP
+* Paolo Cavallini: QGIS-IT ed istituzioni: Casi studio di soluzioni Open Source e diffusione di buone prassi
+* Paolo Cavallini: QGIS Bug Squashing Party, sulla falsariga di https://wiki.debian.org/BSP
 * Luca Mandolesi: collaborazione/gemellaggio/sponsorizzazioni con Archeoimprese (http://www.archeoimprese.it/)
-* Luca Mandolesi: pyArchInit, plugin per l'archeologia e la sua community Una_Quantum inc. Prospettive, sviluppi, futuro.
-* Matteo Ghetta: Processing test, stato dei test, difficoltà riscontrate, futuri sviluppi.
+* Luca Mandolesi: pyArchInit, plugin per l'archeologia e la sua community Una_Quantum inc. Prospettive, sviluppi, futuro
+* Matteo Ghetta: Processing test, stato dei test, difficoltà riscontrate, futuri sviluppi
 * Matteo Ghetta: DataPlotly, un plugin per creare semplici e potenti grafici interattivi in stile D3 (https://d3js.org/)
 * *Paolo Cavallini*: integrare simboli da GFOSS.it
 
