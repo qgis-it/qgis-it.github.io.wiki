@@ -78,4 +78,30 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 
 ## Risultati
 
-Da aggiungere alla fine
+Durante il meeting sono state fatte moltissime discussioni interessantissime. Sono qui raggruppate per *ordine tematico*:
+
+### Social
+
+* facilitare la partecipazione all'HF (percezione che sia solo per i tecnici)
+  * cambiare nome
+* partecipazione della comunità QGIS-IT ai canali social
+  * solo FB o anche altro?
+* impostare un meccanismo che favorisca chi reinveste o sviluppa
+  * ad es. per i corsi, fare certificazione / 10% sul fatturato dei corsi donato a QGIS
+* creare giornate a tema
+* partecipazione a giornate di altro tipo: suggeriteci appuntamenti e partecipiamo
+* premio per la tesi QGIS
+* rinnovare il sito, aggiungendo la possibilità di inserire news e casi interessanti
+
+### Tecnico
+
+* come facilitare testing di nightly?
+* incoraggiare PR
+* aggiungere sets di stili nazionali: primo lavoro fatto da Luca, siamo a disposizione per aiutare altri
+* traduzione plugins in IT: trovate un plugin che vi interessa, chiedete all'autore di generare il .ts per l'italiano e traducetelo; ovviamente qui in lista vi diamo una mano
+* come migliorare le traduzioni?
+  * proposta: trovare una persona che lo faccia in un quadro istituzionale (non nel tempo libero, ma come parte del suo lavoro)
+
+### Next
+
+* prossimo QHF-IT a Padova, a novembre, durante la settimana della consapevolezza geografica (grazie!).
