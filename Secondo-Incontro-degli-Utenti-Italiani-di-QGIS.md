@@ -1,0 +1,59 @@
+# Secondo Incontro degli Utenti Italiani di QGIS
+
+## A cosa serve
+
+La HackFest (o Hackalton o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
+
+Ci sarà spazio per chi vuole:
+* scrivere codice
+* tradurre
+* scrivere documentazione
+* presentare il proprio lavoro
+* chiedere e dare consigli
+* fare proposte di collaborazione
+* fare due chiacchiere con persone sentite solo per email
+
+
+## Dove e quando
+
+* 1 Aula - Aula IP/Geomar presso 
+* domenica 12 Novembre dalle 09.00 alle 17.00 e lunedì 13 Novembre dalle 09.00 alle 13.00.
+
+## Contatti
+
+Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure direttamente a Matteo Ghetta <matteo.ghetta@gmail.com>
+
+## Sponsors
+
+* i partecipanti doneranno il loro tempo
+* GFOSS.it fornrià parziale supporto
+* Master in GIScienze di Padova
+* sponsor sono benvenuti per sostenere l'evento, soprattutto per rifocillare i partecipanti
+
+## Programma
+
+Nessun programma: chi partecipa determinerà gli argomenti e le priorità.
+Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
+
+* breve workshop sulla creazione di test automatici per Processing (QGIS 3)
+* mi piacerebbe si parlasse di plugin: creazione ex novo, porting da QGIS 2.x a QGIS 3 (stefano campus)
+
+## Cibo
+
+Pranzo in sede e cena sociale
+
+## Partecipazione
+
+Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, giorni di partecipazione, Provenienza, Note_):
+
+1. Matteo Ghetta, domenica lunedì, Amburgo
+2. Stefano Campus, domenica lunedì, Torino 
+
+## Cosa serve
+
+* computer
+* meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
+
+## Risultati
+
+Da discutere a fine hackfest
