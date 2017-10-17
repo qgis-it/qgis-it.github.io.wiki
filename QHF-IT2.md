@@ -2,7 +2,7 @@
 
 ## A cosa serve
 
-La HackFest (o Hackalton o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
+La HackFest (o Hackaton o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
 
 Ci sarà spazio per chi vuole:
 * scrivere codice
@@ -16,7 +16,7 @@ Ci sarà spazio per chi vuole:
 
 ## Dove e quando
 
-* 1 Aula - Aula IP/Geomar presso 
+* Aula -  presso Università di Padova (seguiranno info più precise)
 * domenica 12 Novembre dalle 09.00 alle 17.00 e lunedì 13 Novembre dalle 09.00 alle 13.00.
 
 ## Contatti
@@ -26,9 +26,9 @@ Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure d
 ## Sponsors
 
 * i partecipanti doneranno il loro tempo
-* GFOSS.it fornrià parziale supporto
-* Master in GIScienze di Padova
-* sponsor sono benvenuti per sostenere l'evento, soprattutto per rifocillare i partecipanti
+* l'Associazione GFOSS.it fornirà parziale supporto
+* Master in GIScienze dell'Università di Padova ospiterà e fornirà supoporto
+* gli sponsor: sono benvenuti per sostenere l'evento, soprattutto per rifocillare i partecipanti
 
 ## Programma
 
