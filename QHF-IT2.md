@@ -50,6 +50,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 1. Matteo Ghetta, domenica lunedì, Amburgo
 2. Stefano Campus, domenica lunedì, Torino 
 3. Salvatore Fiandaca, domenica lunedi, Capannori (LU) - `Pigrecoinfinito`
+4. Enrico Ferreguti, domenica lunedì, Padova
 
 ## Cosa serve
 
