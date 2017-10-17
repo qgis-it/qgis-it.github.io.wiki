@@ -37,6 +37,7 @@ Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di segu
 
 * breve workshop sulla creazione di test automatici per Processing (QGIS 3)
 * mi piacerebbe si parlasse di plugin: creazione ex novo, porting da QGIS 2.x a QGIS 3 (stefano campus)
+* mi piacerebbe che Paolo o Matteo parlassero di `QGIS 3.0`  e delle infinite nuove feature introdotte!
 
 ## Cibo
 
