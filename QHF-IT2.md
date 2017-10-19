@@ -36,7 +36,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità.
 Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
 
 * breve workshop sulla creazione di test automatici per Processing (QGIS 3)
-* mi piacerebbe si parlasse di plugin: creazione ex novo, porting da QGIS 2.x a QGIS 3 (stefano campus)
+* mi piacerebbe si parlasse di plugin: creazione ex novo, porting da QGIS 2.x a QGIS 3 (stefano campus) (+1 Giuliano)
 * mi piacerebbe che Paolo o Matteo parlassero di `QGIS 3.0`  e delle infinite nuove feature introdotte!
 
 ## Cibo
@@ -52,6 +52,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 3. Salvatore Fiandaca, domenica lunedi, Capannori (LU) - `Pigrecoinfinito`
 4. Enrico Ferreguti, domenica lunedì, Padova
 5. Federico Gianoli, domenica lunedì, Padova
+6. Giuliano Urgeghe, domenica lunedì, Sassari
 
 ## Cosa serve
 
