@@ -41,11 +41,11 @@ Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di segu
 
 ## Cibo
 
-Pranzo in sede e cena sociale
+Pranzo in sede e cena sociale [Segnare la partecipazione alla cena nella lista]
 
 ## Partecipazione
 
-Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, giorni di partecipazione, Provenienza, Note_):
+Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, giorni di partecipazione, Provenienza, Note_, Partecipazione alla cena):
 
 1. Matteo Ghetta, domenica lunedì, Amburgo
 2. Stefano Campus, domenica lunedì, Torino 
