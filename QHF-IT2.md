@@ -53,6 +53,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 4. Enrico Ferreguti, domenica lunedì, Padova
 5. Federico Gianoli, domenica lunedì, Padova
 6. Giuliano Urgeghe, domenica lunedì, Sassari
+7. Alessandro Sarretta, domenica, Padova
 
 ## Cosa serve
 
