@@ -16,7 +16,7 @@ Ci sarà spazio per chi vuole:
 
 ## Dove e quando
 
-* Aula -  presso Università di Padova (seguiranno info più precise)
+* Aula CM -  presso Università di Padova, Via Ognissanti, 39
 * domenica 12 Novembre dalle 09.00 alle 17.00 e lunedì 13 Novembre dalle 09.00 alle 13.00.
 
 ## Contatti
