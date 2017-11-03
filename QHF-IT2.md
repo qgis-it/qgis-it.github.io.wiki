@@ -57,6 +57,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 8. Pierluigi De Rosa, domenica, Bologna (Perugia)
 9. Luca Lanteri, domenica lunedì, Torino
 10. Rocco Pispico, domenica lunedì, Torino
+11. Delio Brentan, domenica, Padova
 
 ## Cosa serve
 
