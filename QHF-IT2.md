@@ -55,6 +55,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 6. Giuliano Urgeghe, domenica lunedì, Sassari
 7. Alessandro Sarretta, domenica, Padova
 8. Pierluigi De Rosa, domenica, Bologna (Perugia)
+9. Luca Lanteri, domenica lunedì, Torino
+10. Rocco Pispico, domenica lunedì, Torino
 
 ## Cosa serve
 
