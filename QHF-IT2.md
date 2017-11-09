@@ -37,7 +37,8 @@ Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di segu
 
 * breve workshop sulla creazione di test automatici per Processing (QGIS 3)
 * mi piacerebbe si parlasse di plugin: creazione ex novo, porting da QGIS 2.x a QGIS 3 (stefano campus) (+1 Giuliano)
-* mi piacerebbe che Paolo o Matteo parlassero di `QGIS 3.0`  e delle infinite nuove feature introdotte!
+* mi piacerebbe che Matteo parlasse di `QGIS 3.0`  e delle infinite nuove feature introdotte! (+1 Fiandaca)
+* creazione repository su [git.OSGEO.org](https://git.osgeo.org/gogs/qgisitalia/QGIS-Italia-Risorse) simboli prodotti da [Arpa Piemonte](https://github.com/GISsymbology/symbols) per condividerli con il plugin [Resources Sharing](https://plugins.qgis.org/plugins/qgis_resource_sharing/) con il supporto di Luca Lantieri (Fiandaca)
 
 ## Cibo
 
