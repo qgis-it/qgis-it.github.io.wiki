@@ -60,7 +60,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 10. Rocco Pispico, domenica lunedì, Torino
 11. Delio Brentan, domenica, Padova
 
-## Social
+## Social - `usare per l'evento Hashtag #QHFIT2`
 
 * sito Gruppo degli utenti italiani di QGIS [qgis.it](http://qgis.it/)
 * pagina [Facebook QGIS Italia](https://www.facebook.com/qgis.it/) amministratori: Paolo C., Matteo G., Luca M. e Totò F.; 
