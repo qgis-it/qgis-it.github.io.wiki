@@ -54,7 +54,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 5. Federico Gianoli, domenica lunedì, Padova
 6. Giuliano Urgeghe, domenica lunedì, Sassari
 7. Alessandro Sarretta, domenica, Padova
-8. Pierluigi De Rosa, domenica, Bologna (Perugia)
+8. ~~Pierluigi De Rosa, domenica, Perugia~~,Non posso più partecipare per motivi personali
 9. Luca Lanteri, domenica lunedì, Torino
 10. Rocco Pispico, domenica lunedì, Torino
 11. Delio Brentan, domenica, Padova
