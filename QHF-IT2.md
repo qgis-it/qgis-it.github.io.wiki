@@ -60,6 +60,14 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 10. Rocco Pispico, domenica lunedì, Torino
 11. Delio Brentan, domenica, Padova
 
+## Social
+
+* sito Gruppo degli utenti italiani di QGIS [qgis.it](http://qgis.it/)
+* pagina [Facebook QGIS Italia](https://www.facebook.com/qgis.it/); 
+* canale [Twitter QGIS Italia](https://twitter.com/qgisitalia?lang=it);
+* Gruppo Facebook QGIS Italia (creato ma non pubblico - utile?);
+* canale telegram QGIS Italia (da creare - utile?);
+
 ## Cosa serve
 
 * computer
