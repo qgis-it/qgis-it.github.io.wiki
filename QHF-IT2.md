@@ -63,9 +63,9 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, gi
 ## Social
 
 * sito Gruppo degli utenti italiani di QGIS [qgis.it](http://qgis.it/)
-* pagina [Facebook QGIS Italia](https://www.facebook.com/qgis.it/); 
-* canale [Twitter QGIS Italia](https://twitter.com/qgisitalia?lang=it);
-* Gruppo Facebook QGIS Italia (creato ma non pubblico - utile?);
+* pagina [Facebook QGIS Italia](https://www.facebook.com/qgis.it/) amministratori: Paolo C., Matteo G., Luca M. e Totò F.; 
+* canale [Twitter QGIS Italia](https://twitter.com/qgisitalia?lang=it) creato da Salvatore Larosa;
+* Gruppo Facebook QGIS Italia (creato ma non pubblico - utile?) amministratore Totò Fiandaca e Ivano Giuliano;
 * canale telegram QGIS Italia (da creare - utile?);
 
 ## Cosa serve
