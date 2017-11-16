@@ -93,8 +93,8 @@ Durante il meeting sono state fatte moltissime discussioni interessantissime. So
 
 * [Canale Twitter](https://twitter.com/qgisitalia?lang=it) `QGIS Italia` creato da Salvatore Larosa (@slarosa);
   - collegato alla pagina Facebook di QGIS Italia;
-* Bot inline @qgisitbot per ricerca thread `ML qgis_it_user`; creato da Salvatore Larosa;
-* [Canale Telegram](https://git.osgeo.org/gogs/qgisitalia/QGIS-Italia-bot) [`QGIS Italia`](http://t.me/qgisitalia) creato da Salvatore Larosa;
+* Bot inline [@qgisitbot](https://git.osgeo.org/gogs/qgisitalia/QGIS-Italia-bot) per ricerca thread `ML qgis_it_user`; creato da Salvatore Larosa;
+* Canale Telegram [`QGIS Italia`](http://t.me/qgisitalia) creato da Salvatore Larosa;
   - collegato alla pagina Facebook di QGIS Italia;
 
 ### Next
