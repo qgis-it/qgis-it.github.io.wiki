@@ -88,6 +88,7 @@ Durante il meeting sono state fatte moltissime discussioni interessantissime. So
 * dimostrazione 3D di QGIS;
 * GeoNode e suo utilizzo pratico;
 * scrittura plugin e porting da QGIS 2 QGIS 3;
+* discussione stili SLD e loro esportazione da QGIS;
 
 ### Social
 
