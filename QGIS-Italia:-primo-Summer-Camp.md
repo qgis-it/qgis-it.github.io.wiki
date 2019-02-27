@@ -43,3 +43,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Stefano Campus, Torino, Autonoma, 1 (9 anni)
 * Alberto Grava, Vittorio Veneto (TV), ostello o tenda
 * Paolo Cavallini, indifferente
+* Federico Gianoli, Padova, ostello o tenda
