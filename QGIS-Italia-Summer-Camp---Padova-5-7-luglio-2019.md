@@ -14,15 +14,26 @@ Da venerdì 5 a domenica 7 luglio 2019
 * Disponibile bike sharing.
 
 
-## PROPOSTE DI ATTIVITA' 
+## PROPOSTE DI ATTIVITA'
+* laboratorio **Come divenire un traduttore**
 * sessione di traduzione, prima comunitaria e poi individuale
 * un paio di postazioni con super esperti di qgis coi quali gli utenti staccano un ticket per problemi individuali e in mezz'ora vengono instradati alla soluzione
+* laboratorio **Come gestire un bug: aprire un ticket, verificarlo, chiuderlo**
 * bug fixing
+* mini interventi di 3 min in cui si riferisce un tema di interesse
+* incontro pubblico con interventi, anche ad invito, tavole rotonde su temi specifici ecc.
+* laboratorio **Partecipa allo sviluppo del plugin X**: lo sviluppatore di un plugin spiega come è stato fatto, come funziona "dietro le quinte", come si può contribuire aggiungendo funzioni ed opzioni
+* laboratorio **Confronto GIS**: vari software a confronto, gli utenti discutono i relativi meriti e problemi, per arrivare ad un documento condiviso
+* laboratorio **Liberiamoci: installare QGIS e Linux**
+* Laboratorio **QField** con esperienza fra i pioppi
+* interazione con OpenStreetMap, Mapillary ecc.
 * corso di alfabetizzazione su qgis 3.x (4 ore)
+* caccia al geotesoro
 
 
 ## PARTECIPANTI
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
 
 * Stefano Campus, Torino, Autonoma, 1 (9 anni)
-* Alberto Grava, Vittorio Veneto (TV), ostello o tenda 
+* Alberto Grava, Vittorio Veneto (TV), ostello o tenda
+* Paolo Cavallini, indifferente
