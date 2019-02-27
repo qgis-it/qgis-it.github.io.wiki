@@ -1,11 +1,11 @@
-## DOVE
+## Dove
 
 Padova Parco Fenice (https://www.fondazionefenice.it/scopri-fenice/).
 
-## QUANDO
+## Quando
 Da venerdì 5 a domenica 7 luglio 2019
 
-## SISTEMAZIONE
+## Sistemazione
 * Ostello (ca 40 posti in camerate);
 * Aule per i gruppi di lavoro/presentazioni, etc. (da confermare appena abbiamo un po' di numeri);
 * Rete internet veloce, cucina, griglia, forno a legna e 4 ettari di verde;
@@ -14,7 +14,7 @@ Da venerdì 5 a domenica 7 luglio 2019
 * Disponibile bike sharing.
 
 
-## PROPOSTE DI ATTIVITA'
+## Proposte di attività
 * laboratorio **Come divenire un traduttore**
 * sessione di traduzione, prima comunitaria e poi individuale
 * un paio di postazioni con super esperti di qgis coi quali gli utenti staccano un ticket per problemi individuali e in mezz'ora vengono instradati alla soluzione
@@ -35,7 +35,7 @@ Da venerdì 5 a domenica 7 luglio 2019
 L'evento deve autosostenersi: l'idea è che ci partecipa per apprendere versi una quota, il più contenuta possibile, che copre le spese anche di chi partecipa per insegnare e contribuire fattivamente
 Elenecate qui le proposte di sponsorship.
 
-## PARTECIPANTI
+## Partecipanti
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
 
 * Stefano Campus, Torino, Autonoma, 1 (9 anni)
