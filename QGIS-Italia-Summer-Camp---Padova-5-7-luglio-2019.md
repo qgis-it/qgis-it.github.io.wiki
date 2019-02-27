@@ -5,7 +5,7 @@ Padova Parco Fenice (https://www.fondazionefenice.it/scopri-fenice/).
 ## QUANDO
 Da venerdì 5 a domenica 7 luglio 2019
 
-SISTEMAZIONE
+## SISTEMAZIONE
 * Ostello (ca 40 posti in camerate);
 * Aule per i gruppi di lavoro/presentazioni, etc. (da confermare appena abbiamo un po' di numeri);
 * Rete internet veloce, cucina, griglia, forno a legna e 4 ettari di verde;
