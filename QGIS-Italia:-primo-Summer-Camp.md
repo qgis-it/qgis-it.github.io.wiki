@@ -35,7 +35,7 @@ Da venerdì 5 a domenica 7 luglio 2019
 L'evento deve autosostenersi: l'idea è che ci partecipa per apprendere versi una quota, il più contenuta possibile, che copre le spese anche di chi partecipa per insegnare e contribuire fattivamente
 Elenecate qui le proposte di sponsorship.
 
-* Sponsorizzazione dell'Associazione GFOSS.it
+* Sponsorizzazione dell'Associazione GFOSS.it (skampus)
 
 ## Partecipanti
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
