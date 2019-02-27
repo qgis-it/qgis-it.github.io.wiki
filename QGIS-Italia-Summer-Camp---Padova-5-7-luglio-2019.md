@@ -10,7 +10,8 @@ Da venerdì 5 a domenica 7 luglio 2019
 * Aule per i gruppi di lavoro/presentazioni, etc. (da confermare appena abbiamo un po' di numeri);
 * Rete internet veloce, cucina, griglia, forno a legna e 4 ettari di verde;
 * Agriturismo con camere a poche centinaia di metri dal luogo;
-* Possibilità di piantare delle tende.
+* Possibilità di piantare delle tende;
+* Disponibile bike sharing.
 
 
 ## PROPOSTE DI ATTIVITA' 
@@ -24,3 +25,4 @@ Da venerdì 5 a domenica 7 luglio 2019
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
 
 * Stefano Campus, Torino, Autonoma, 1 (9 anni)
+* Alberto Grava, Vittorio Veneto (TV), ostello o tenda 
