@@ -45,3 +45,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Paolo Cavallini, indifferente
 * Federico Gianoli, Padova, ostello o tenda
 * Amedeo Fadini (1 bambino piccolo, 1 cane grande) Tenda
+* Luca Battistella, Varese, indifferente
