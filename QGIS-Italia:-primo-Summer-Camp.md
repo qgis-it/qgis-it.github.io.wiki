@@ -46,3 +46,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Federico Gianoli, Padova, ostello o tenda
 * Amedeo Fadini (1 bambino piccolo, 1 cane grande) Tenda
 * Luca Battistella, Varese, indifferente
+* Edoardo Agnesi, Montopoli in Val d'Arno (PI), tenda o ostello
