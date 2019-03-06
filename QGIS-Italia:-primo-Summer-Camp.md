@@ -48,3 +48,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Luca Battistella, Varese, indifferente
 * Edoardo Agnesi, Montopoli in Val d'Arno (PI), tenda o ostello
 * Enrico Ferreguti, Padova con bimbo (7 anni) in tenda
+* Guido Ceccherini, Varese, indifferente
