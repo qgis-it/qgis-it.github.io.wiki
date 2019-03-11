@@ -14,7 +14,7 @@ Da venerdì 5 a domenica 7 luglio 2019
 * Disponibile bike sharing.
 
 ## Costi
-In via di definizione
+In via di definizione 
 
 ## Proposte di attività
 * laboratorio **Come divenire un traduttore**
