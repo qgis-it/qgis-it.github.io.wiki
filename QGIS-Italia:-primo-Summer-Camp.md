@@ -13,6 +13,8 @@ Da venerdì 5 a domenica 7 luglio 2019
 * Possibilità di piantare delle tende;
 * Disponibile bike sharing.
 
+## Costi
+In via di definizione
 
 ## Proposte di attività
 * laboratorio **Come divenire un traduttore**
