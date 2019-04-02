@@ -39,7 +39,7 @@ Elenecate qui le proposte di sponsorship.
 
 * Sponsorizzazione dell'Associazione GFOSS.it (skampus)
 
-## Partecipanti
+## Partecipanti - Per favore confermare la vostra presenza anche dal sito ufficiale compilando il modulo di iscrizione
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
 
 * Stefano Campus, Torino, Autonoma, 1 (9 anni)
