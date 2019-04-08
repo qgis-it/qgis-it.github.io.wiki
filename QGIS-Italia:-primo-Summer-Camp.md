@@ -1,3 +1,6 @@
+## Pagina Web ufficiale
+http://qgis.it/summer_camp.html
+
 ## Dove
 
 Padova Parco Fenice (https://www.fondazionefenice.it/scopri-fenice/).
