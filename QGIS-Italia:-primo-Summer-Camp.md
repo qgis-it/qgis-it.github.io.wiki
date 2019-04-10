@@ -34,6 +34,7 @@ In via di definizione
 * interazione con OpenStreetMap, Mapillary ecc.
 * corso di alfabetizzazione su qgis 3.x (4 ore)
 * caccia al geotesoro
+* associazione qgis.it, pro/contro, la facciamo? quali vantaggi per i soci? quali per noi?
 
 ## Budget
 
