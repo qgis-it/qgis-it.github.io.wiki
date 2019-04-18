@@ -17,7 +17,9 @@ Da venerdì 5 a domenica 7 luglio 2019
 * Disponibile bike sharing.
 
 ## Costi
-In via di definizione 
+3 Modalità di iscrizione,
+con pernotto, senza pernotto e studenti/accompagnatori.
+Tutte le informazioni qui: http://qgis.it/summer_camp.html
 
 ## Proposte di attività
 * laboratorio **Come divenire un traduttore**
@@ -43,7 +45,10 @@ Elenecate qui le proposte di sponsorship.
 
 * Sponsorizzazione dell'Associazione GFOSS.it (skampus)
 
-## Partecipanti - Per favore confermare la vostra presenza anche dal sito ufficiale compilando il modulo di iscrizione
+## Partecipanti - Per favore confermare la vostra presenza anche dal sito ufficiale compilando il modulo di iscrizione ed iscrivendovi a questa pagina: http://qgis.it/summer_camp.html
+
+L'iscrizione su questa pagina non è sufficiente. Le iscrizioni devono passare attraverso il sito qgis.it
+
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
 
 * Stefano Campus, Torino, Autonoma, 1 (9 anni)
