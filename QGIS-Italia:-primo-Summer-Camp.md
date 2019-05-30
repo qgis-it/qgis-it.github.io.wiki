@@ -61,3 +61,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Enrico Ferreguti, Padova con bimbo (7 anni) in tenda
 * Guido Ceccherini, Varese, indifferente
 * Federico Scotto, Massa, tenda o ostello
+* Salvatore Fiandaca, Capannori, indifferente
