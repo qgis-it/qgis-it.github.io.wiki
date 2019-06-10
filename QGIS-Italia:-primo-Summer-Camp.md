@@ -62,3 +62,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Guido Ceccherini, Varese, indifferente
 * Federico Scotto, Massa, tenda o ostello
 * Salvatore Fiandaca, Capannori, indifferente
+* Marco Cecchinato, Treviso, Autonomo
