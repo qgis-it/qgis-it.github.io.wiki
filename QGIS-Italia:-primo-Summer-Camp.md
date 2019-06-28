@@ -35,6 +35,7 @@ Tutte le informazioni qui: http://qgis.it/summer_camp.html
 * Laboratorio **QField** con esperienza fra i pioppi
 * interazione con OpenStreetMap, Mapillary ecc.
 * corso di alfabetizzazione su qgis 3.x (4 ore)
+* le meraviglie del **Form Layout** (2 ore)
 * caccia al geotesoro
 * associazione qgis.it, pro/contro, la facciamo? quali vantaggi per i soci? quali per noi?
 
@@ -63,3 +64,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Federico Scotto, Massa, tenda o ostello
 * Salvatore Fiandaca, Capannori, indifferente
 * Marco Cecchinato, Treviso, Autonomo
+* Rocco Pispico, Torino, ostello
