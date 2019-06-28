@@ -51,7 +51,7 @@ L'iscrizione su questa pagina non è sufficiente. Le iscrizioni devono passare a
 
 Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed età
 
-* Stefano Campus, Torino, Autonoma, 1 (9 anni)
+* Stefano Campus, Torino, Autonoma
 * Alberto Grava, Vittorio Veneto (TV), ostello o tenda
 * Paolo Cavallini, indifferente
 * Federico Gianoli, Padova, ostello o tenda
