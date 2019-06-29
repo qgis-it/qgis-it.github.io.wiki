@@ -26,6 +26,7 @@ Tutte le informazioni qui: http://qgis.it/summer_camp.html
 * sessione di traduzione, prima comunitaria e poi individuale
 * un paio di postazioni con super esperti di qgis coi quali gli utenti staccano un ticket per problemi individuali e in mezz'ora vengono instradati alla soluzione
 * laboratorio **Come gestire un bug: aprire un ticket, verificarlo, chiuderlo**
+* bug importanti: come contattare uno sviluppatore e quanto costa chiedere la risoluzione in tempi brevi
 * bug fixing
 * mini interventi di 3 min in cui si riferisce un tema di interesse
 * incontro pubblico con interventi, anche ad invito, tavole rotonde su temi specifici ecc.
