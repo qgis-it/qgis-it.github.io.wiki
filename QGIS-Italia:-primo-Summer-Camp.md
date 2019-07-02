@@ -66,3 +66,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Salvatore Fiandaca, Capannori, indifferente
 * Marco Cecchinato, Treviso, Autonomo
 * Rocco Pispico, Torino, ostello
+* Mario Baranzini, Ticino, autonomo
