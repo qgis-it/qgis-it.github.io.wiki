@@ -39,6 +39,8 @@ Tutte le informazioni qui: http://qgis.it/summer_camp.html
 * le meraviglie del **Form Layout** (2 ore)
 * caccia al geotesoro
 * associazione qgis.it, pro/contro, la facciamo? quali vantaggi per i soci? quali per noi?
+* nuovo layout per la documentazione di QGIS basato su readthedocs. Qualche interessato a dare una mano?
+* breve workshop DataPlotly, casi d'uso
 
 ## Budget
 
@@ -67,3 +69,4 @@ Indicare Nome, Cognome, Provenienza, Sistemazione preferita, Numero bambini ed e
 * Marco Cecchinato, Treviso, Autonomo
 * Rocco Pispico, Torino, ostello
 * Mario Baranzini, Ticino, autonomo
+* Matteo Ghetta, Brunico (Sudtirolo -> 'Italia'), indifferente
