@@ -54,15 +54,28 @@ Anche in questo caso non c'è tanto da spiegare, si fa tutto dal sito di [github
 Questa procedura viene interamente fatta dal sito di [github](https://github.com/)
 
 * cercare il repository di QGIS
+
+  [[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/repo_qgis.png]]
+
 * cliccare sul pulsante fork
+
+  [[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/fork_qgis.png]]
+
 * a questo punto si avrà la copia forkata di QGIS sul proprio account di github
+
+  [[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/forked_qgis.png]]
 
 ### 3. clonare il fork sul proprio computer
 
 La procedura cambia a seconda del sistema operativo. Di seguito un esempio su una macchina Linux
 
 * aprire un terminale e spostarsi nella cartella in cui si vuole clonare il repository forkato. Una volta scelta la cartella bisogna copiare l'url di github del fork...
+
+  [[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/copy_fork.png]]  
+
 * ... e incollarlo nel terminale con il seguente comando `git clone git@github.com:ghtmtt/QGIS.git`
+
+  [[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/clone_fork.png]] 
 
 Basta aspettare un po' (il repository di QGIS pesa poco più di un GB) e si avrà una esatta copia locale su cui si potrà lavorare
 
@@ -76,6 +89,8 @@ Ci sono già diversi algoritmi di Processing che sono accompagnati da test. L'el
 
 Per vedere quali algoritmi hanno già un test si può aprire il file `qgis_algorithm_tests.yaml` cercare il nome inglese dell'algoritmo. Per esempio l'algoritmo Densify geometries ha già un test e lo si può trovare cercando `qgis:densifygeometries`.
 
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/densify_test.png]]
+
 È quindi **fondamentale** cercare prima gli algoritmi sprovvisti di test per evitare di creare dei doppioni. 
 
 ### 6. Lanciare l'algoritmo e verificare che il risultato sia corretto
@@ -88,15 +103,25 @@ Questi dati (ed eventualmente anche dati creati ad hoc) sono nella cartella: `QG
 
 Affinchè i test funzionino correttamente è fondamentale usare solamente dati presenti in questa cartella. Quindi caricate i dati predefiniti in questa cartella e scegliete l'algoritmo che volete testare, in questo esempio l'algoritmo `Difference`.
 
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/loading_data.png]]
+
 Lanciare l'algoritmo e verificare che il risultato sia corretto.
 
 ### 7. Copiare il test e i risultati in una particolare cartella di QGIS
 
-Se tutto si è svolto correttamente, il risultato deve essere salvato come file gml nella cartella `QGIS/QGIS/python/plugins/processing/tests/testdata/expected` del repository di QGIS.
+Se tutto si è svolto correttamente, il risultato deve essere salvato come file gml nella cartella `QGIS/QGIS/python/plugins/processing/tests/testdata/expected` del repository di QGIS:
+
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/difference.png]]
 
 Se avete lanciato l'algoritmo con i dati di input dalla cartella corretta e avete salvato il risultato nella cartella coerente, siete pronti per copiare una specifica stringa che l'architettura degli unit test ha creato.
 
-Cliccate su `Processing --> Storico e Log` e espandete il menu degli algoritmi. Il primo della lista è l'algoritmo più recente che avete lanciato. Facendo click con il tasto denstro compare l'opzione `Create Test`. Si aprirà una nuova finestra con una stringa di testo.
+Cliccate su `Processing --> Storico e Log` e espandete il menu degli algoritmi. Il primo della lista è l'algoritmo più recente che avete lanciato. Facendo click con il tasto denstro compare l'opzione `Create Test` e 
+
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/create_test.png]]
+
+si aprirà una nuova finestra con una stringa di testo:
+
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/unit_test.png]]
 
 Questa stringa va copiata e incollata in fondo al file `qgis_algorithm_tests.yaml` che si trova nella cartella QGIS/python/plugins/processing/tests/testdata.
 
@@ -148,8 +173,11 @@ Quindi state inviando le modifiche del branch processing_test_difference al bran
 
 Sul vostro repository di github vedrete un messaggio del genere: 
 
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/push_origin.png]]
+
 cliccando sul pulsante `Compare & pull request` potete chiedere che le modifiche del vostro repository vengano mandate anche al repository originale di QGIS. Compilate con cura i vari campi. importante è che le modifiche del vostro branch siano mandate al branch master di QGIS e che il titolo della Pull Request sia esplicativo. Questo permetterà agli sviluppatori di velocizzare la verifica delle modifiche: 
 
+[[https://github.com/qgis-it/qgis-it.github.io/blob/master/img/wiki/pull_request.png]]
 
 Quando siete sicuri cliccate su `Create Pull Request`. Verrete reindirizzati all'elenco di tutte le Pull Request di QGIS dove potete vedere l'avanzamento della compilazione remota di QGIS e verificare che il procedimento sia stato effettuato correttamente:
 
