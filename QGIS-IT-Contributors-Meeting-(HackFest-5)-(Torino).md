@@ -52,6 +52,7 @@ Pizzette etc.
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Provenienza, Note):
 
 1. Federico Gianoli, Ispra (Va)
+2. Stefano Campus, Torino
 
 ## Cosa serve
 
