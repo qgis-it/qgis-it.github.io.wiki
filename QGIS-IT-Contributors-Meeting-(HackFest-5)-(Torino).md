@@ -54,6 +54,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 1. Federico Gianoli, Ispra (Va)
 2. Stefano Campus, Torino
 3. Alberto Grava, Vittorio Veneto (Tv)
+4. Roberta Fagandini, Genova
+5. Roberto Marzocchi, Genova
 
 ## Cosa serve
 
