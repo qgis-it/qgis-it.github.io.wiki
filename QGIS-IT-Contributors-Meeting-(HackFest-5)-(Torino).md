@@ -45,7 +45,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
   
 
 ## Cibo
-Pizzette etc.
+Pizzette etc. Se qualcuno ha voglia di portare una qualche specialità regionale è sempre ben accetto
 
 ## Partecipazione
 
