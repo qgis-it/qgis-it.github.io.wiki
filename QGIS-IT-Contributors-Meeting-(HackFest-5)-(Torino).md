@@ -60,6 +60,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 ## Cosa serve
 
 Computer, con QGIS Installato
+Se possibile una prolunga elettrica
+
 
 ## Risultati
 
