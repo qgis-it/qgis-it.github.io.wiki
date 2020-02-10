@@ -56,6 +56,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 3. Alberto Grava, Vittorio Veneto (Tv)
 4. Roberta Fagandini, Genova
 5. Roberto Marzocchi, Genova
+6. Tommaso Beschi, Castiglione delle Stiviere (MN)
 
 ## Cosa serve
 
