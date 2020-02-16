@@ -57,6 +57,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 4. Roberta Fagandini, Genova
 5. Roberto Marzocchi, Genova
 6. Tommaso Beschi, Castiglione delle Stiviere (Mn)
+7. Francesco D'Amore, Palermo
 
 ## Cosa serve
 
