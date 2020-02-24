@@ -42,6 +42,10 @@ Tutte le informazioni qui: http://qgis.it
 * nuovo layout per la documentazione di QGIS basato su readthedocs. Qualche interessato a dare una mano?
 * breve workshop DataPlotly, casi d'uso
 
+## Comitato organizzatore
+* Federico Gianoli
+
+
 ## Budget
 
 L'evento deve autosostenersi: l'idea è che ci partecipa per apprendere versi una quota, il più contenuta possibile, che copre le spese anche di chi partecipa per insegnare e contribuire fattivamente
