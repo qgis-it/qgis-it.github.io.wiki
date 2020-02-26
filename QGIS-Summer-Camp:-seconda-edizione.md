@@ -41,7 +41,7 @@ Tutte le informazioni qui: http://qgis.it
 * associazione qgis.it, pro/contro, la facciamo? quali vantaggi per i soci? quali per noi?
 * nuovo layout per la documentazione di QGIS basato su readthedocs. Qualche interessato a dare una mano?
 * breve workshop DataPlotly, casi d'uso
-* ITA Translate sprint
+* ITA Translation sprint
 
 ## Comitato organizzatore
 * Federico Gianoli
