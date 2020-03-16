@@ -6,7 +6,7 @@ http://qgis.it
 Padova Parco Fenice (https://www.fondazionefenice.it/scopri-fenice/).
 
 ## Quando
-Da venerdì 5 a domenica 7 luglio 2020
+Da venerdì 3 a domenica 5 luglio 2020
 
 ## Sistemazione
 * Ostello (ca 40 posti in camerate);
