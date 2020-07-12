@@ -42,6 +42,18 @@ Nel gruppo potremo discutere su quale traduzione sia migliore per una fraseo una
 
 Link al [gruppo Telegram](https://t.me/qgis_it_traduzione)
 
+## Suggerimenti e prassi ## 
+- il verbo è tradotto all'imperativo (Open project = Apri progetto)
+- rispetta punteggiatura, spazi, a capo, maiusucole/minuscole dell'originale
+- controllate sempre le traduzioni precedenti. Se sono sbagliate, correggete se non sono già state revisionate; se già revisionate, segnalate l'errore al coordinatore. Se le traduzioni precedenti non sono sbagliate, ma pensate si possano migliorare, segnalate e apriamo discussione, dopodiché eventualmente si farà cambio massivo. 
+Non rimettiamo in discussione scelte fatte anni fa, soprattutto se stilistiche: puntiamo ad avere la traduzione completa e accurata.
+- cerca di tradurre tutto. ci sono comunque termini che si è deciso di mantenere in originale:
+   * _Layer_, quando o si riferisce indifferentemente a raster e vettori, oppure dal contesto non si capisce a quale tipo ci si riferisca
+   * _Buffer_
+   * _Feature_ è _Elemento_ non _Geometria_
+
+
+
 _Per qualsiasi informazione o dubbio scrivici: traduzioni@qgis.it_
 
 
