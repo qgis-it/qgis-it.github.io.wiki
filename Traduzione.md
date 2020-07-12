@@ -12,7 +12,7 @@ Vedrai 3 risorse:
 * QGIS Documentation, ovvero tutta la manualistica inerente QGIS
 * QGIS Website, il sito web di QGIS
 
-segli il progetto a cui vuoi contribuire cliccandoci sopra.
+scegli il progetto a cui vuoi contribuire cliccandoci sopra.
 
 * l'amministratore vedrà la tua iscrizione e ti accetterà nel team dei traduttori
 * ogni progetto è composto da una a più risorse (corrispondenti per esempio ai capitoli del manuale). Clicca sulla risorsa che vuoi tradurre e clicca su translate.
@@ -35,7 +35,12 @@ Nella parte in alto a destraè presente un pulsante **FONDAMENTALE** da utilizza
 
 Nella scheda centrale (dove si può inserire la traduzione della stringa) nella parte inferiore si possono vedere delle informazioni aggiuntive sulla stringa. A volte ci sono informazioni sul contesto della stringa e sul percorso. Se si hanno dubbi su come tradurre la stringa queste informazioni aggiuntive possono aiutare moltissimo.
 
-In generale, se hai dei dubbi **NON** tradurre, ma scriveri in lista dove possiamo discutere apertamente e trovare la traduzione migliore.
+In generale, se hai dei dubbi **NON** tradurre, ma scrivi in lista dove possiamo discutere apertamente e trovare la traduzione migliore.
+
+Abbiamo creato un gruppo Telegram  specifico per chi ha a cuore la traduzione di QGIS.
+Nel gruppo potremo discutere su quale traduzione sia migliore per una fraseo una parola, condividere dubbi e scelte, segnalare errori e proporre miglioramenti.
+
+Link al [gruppo Telegram](https://t.me/qgis_it_traduzione)
 
 _Per qualsiasi informazione o dubbio scrivici: traduzioni@qgis.it_
 
