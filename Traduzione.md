@@ -51,6 +51,7 @@ Non rimettiamo in discussione scelte fatte anni fa, soprattutto se stilistiche: 
    * _Layer_, quando o si riferisce indifferentemente a raster e vettori, oppure dal contesto non si capisce a quale tipo ci si riferisca
    * _Buffer_
    * _Feature_ è _Elemento_ non _Geometria_
+   * _Editor_ è non tradotto
 
 
 
