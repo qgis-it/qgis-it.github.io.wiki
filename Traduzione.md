@@ -47,6 +47,8 @@ Link al [gruppo Telegram](https://t.me/qgis_it_traduzione)
 - rispetta punteggiatura, spazi, a capo, maiusucole/minuscole dell'originale
 - controllate sempre le traduzioni precedenti. Se sono sbagliate, correggete se non sono già state revisionate; se già revisionate, segnalate l'errore al coordinatore. Se le traduzioni precedenti non sono sbagliate, ma pensate si possano migliorare, segnalate e apriamo discussione, dopodiché eventualmente si farà cambio massivo. 
 Non rimettiamo in discussione scelte fatte anni fa, soprattutto se stilistiche: puntiamo ad avere la traduzione completa e accurata.
+- Aggiungete le parole mancabti nel glossario.
+- Le parole inglese al plurale che manteniamo in italiano si declinano al singolare (EN _Layers_, IT _Layer_)
 - cerca di tradurre tutto. ci sono comunque termini che si è deciso di mantenere in originale:
    * _Layer_, quando o si riferisce indifferentemente a raster e vettori, oppure dal contesto non si capisce a quale tipo ci si riferisca
    * _Buffer_
