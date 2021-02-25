@@ -19,6 +19,7 @@ Il gruppo QGIS.it, vuole cogliere al volo questa opportunità di partecipazione 
 - Migliorare la gestione delle dipendenze dei moduli di Python nei plugin di QGIS. Molti plugin fanno uso di librerie esterne di python che vengono inclusi nel pacchetto di installazione del plugin, ma tale situazione caotica causa conflitti fra plugin ed errori inaspettati. Sono state formulate delle risoluzioni al problema delle dipendenze ma che non sono mai approdate ad una concretizzazione, anzi naufragate in un dibattito poco operativo [https://github.com/qgis/QGIS-Enhancement-Proposals/issues/179](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/179) Sarebbe interessante contattare l'autore per riproporre la QEP come proposal 2021
 - Migliorare il Calcolatore Raster, aggiungere la possibilità di usare espressioni
 - Implementare le statistiche per l'analisi raster [https://github.com/qgis/QGIS/issues/40655](https://github.com/qgis/QGIS/issues/40655)
+- migliorare alcune funzionalità del browser per utente entry level (es. possibilità di rinominare shapefile, correzione bachi https://github.com/qgis/QGIS/issues/33778#issuecomment-776788629, altro)
 - ....
 
 Le proposte dovranno successivamente dettagliate, quotate e preparate per la platea internazionale di QGIS, quindi dovranno essere selezionate tra queste e tra altre che si auspica possano pervenire dai numerosi utenti e partecipanti alla comunità italiana
