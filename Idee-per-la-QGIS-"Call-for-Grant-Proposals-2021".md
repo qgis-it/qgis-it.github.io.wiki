@@ -17,6 +17,8 @@ Il gruppo QGIS.it, vuole cogliere al volo questa opportunità di partecipazione 
 - Rispolverare i Virtual Layers, migliorarne le prestazioni e l'integrazione con le altre funzionalità di QGIS e la facilità di interazione con l'utente, in particolare come output di algoritmi di processing, in modo da ottenere progetti in cui i layers sono dinamicamente collegati tra di loro.
 - Migliorare l'accesso alla documentazione di programmazione degli algoritmi di processing, direttamente dalla finestra di dialogo (copia incolla dei nomi dei parametri che appaiono come tooltip)
 - Migliorare la gestione delle dipendenze dei moduli di Python nei plugin di QGIS. Molti plugin fanno uso di librerie esterne di python che vengono inclusi nel pacchetto di installazione del plugin, ma tale situazione caotica causa conflitti fra plugin ed errori inaspettati. Sono state formulate delle risoluzioni al problema delle dipendenze ma che non sono mai approdate ad una concretizzazione, anzi naufragate in un dibattito poco operativo [https://github.com/qgis/QGIS-Enhancement-Proposals/issues/179](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/179) Sarebbe interessante contattare l'autore per riproporre la QEP come proposal 2021
+- Migliorare il Calcolatore Raster, aggiungere la possibilità di usare espressioni
+- Implementare le statistiche per l'analisi raster [https://github.com/qgis/QGIS/issues/40655](https://github.com/qgis/QGIS/issues/40655)
 - ....
 
 Le proposte dovranno successivamente dettagliate, quotate e preparate per la platea internazionale di QGIS, quindi dovranno essere selezionate tra queste e tra altre che si auspica possano pervenire dai numerosi utenti e partecipanti alla comunità italiana
