@@ -20,7 +20,7 @@ Il gruppo QGIS.it, vuole cogliere al volo questa opportunità di partecipazione 
 - Migliorare il Calcolatore Raster, aggiungere la possibilità di usare espressioni
 - Implementare le statistiche per l'analisi raster [https://github.com/qgis/QGIS/issues/40655](https://github.com/qgis/QGIS/issues/40655)
 - migliorare alcune funzionalità del browser per utente entry level (es. possibilità di rinominare shapefile, correzione bachi https://github.com/qgis/QGIS/issues/33778#issuecomment-776788629, altro)
-- migliorare il calcolatore di campi, aggiungere la possibilità di lettura di `campi e valori` di layer richiamati tramite le funzioni `get_feature` o aggregate` (vedi [#37544](https://github.com/qgis/QGIS/issues/37544))
+- migliorare il calcolatore di campi, aggiungere la possibilità di lettura di `campi e valori` di layer richiamati tramite le funzioni `get_feature` o `aggregate` (vedi [#37544](https://github.com/qgis/QGIS/issues/37544))
 - ....
 
 Le proposte dovranno successivamente dettagliate, quotate e preparate per la platea internazionale di QGIS, quindi dovranno essere selezionate tra queste e tra altre che si auspica possano pervenire dai numerosi utenti e partecipanti alla comunità italiana
