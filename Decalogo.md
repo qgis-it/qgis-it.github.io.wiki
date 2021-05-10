@@ -1,5 +1,5 @@
 
-    1 1. Sei il benvenuto nella chat della comunità di QGIS;
+1. Sei il benvenuto nella chat della comunità di QGIS;
 1.     2 Sii cortese e rispettoso sempre (anche quando ti sembra che altri non lo siano);
 1.     3 le domande son sempre utili e benvenute, le risposte dipendono dalle domande;
 1.     4 prima di chiedere aiuto, cerca sul web. Nel 99% dei casi la risposta esiste già ed è quella giusta;
