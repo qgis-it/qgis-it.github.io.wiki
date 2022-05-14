@@ -1,2 +1,0 @@
-# GDAL 
-[GDAL](www.gdal.org) è una libreria di traduzione per i formati di dati geospaziali raster e vettoriali, rilasciata sotto [https://gdal.org/license.html#license](licenza Open Source MIT) dalla Open Source Geospatial Foundation. Come libreria, presenta all'applicazione chiamante un singolo modello astratto di dati raster e un singolo modello astratto di dati vettoriali per tutti i formati supportati. È inoltre dotata di una serie di utility a riga di comando per la traduzione e l'elaborazione dei dati. 
