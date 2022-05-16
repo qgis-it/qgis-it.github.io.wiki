@@ -104,5 +104,5 @@ _FOR IN DO - DA LAYER UNICO A SINGOLI FILE DISTINTI (PG2multishp)_
 
 
 _CONVERTIRE RASTER ECW IN GEOTIFF_  
-::Trasforma una immagine raster in formato propietario ecw in un geotiff mantenendo più o meno la stessa dimensione del file, con compressione JPG e creazione del file world. Spazio colore è di tipo YCBCR e interlacciamento tipo Pixel.  
+::Trasforma una immagine raster in formato propietario ecw in un geotiff mantenendo più o meno la stessa dimensione del file, con compressione JPG e creazione del file world. Spazio colore è di tipo YCBCR e interlacciamento tipo Pixel.   
 `gdal_translate -a_srs EPSG:32632 -co COMPRESS=JPEG -co JPEG_QUALITY=75 -co TFW=YES -co INTERLEAVE=PIXEL -co PHOTOMETRIC=YCBCR -of GTiff  C:\INPUT\input.ecw C:\OUTPUT\output.tif`
