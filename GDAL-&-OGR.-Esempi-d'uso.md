@@ -97,4 +97,12 @@ _FOR IN DO - DA LAYER UNICO A SINGOLI FILE DISTINTI (PG2multishp)_
 ::STEP_1) prima genera la lista con i valori distinti degli attributi  
 `ogr2ogr -f CSV "C:\temp\lista_attributi_distinti.csv" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" -sql "select distinct nomecampo from nomeschema.nome_tabella"`  
 ::STEP_2) poi elimina intestazione dal file CSV ed infine esegue il loop  
-`for /f "skip=1 usebackq tokens=1 delims=," %a in ("C:\temp\lista_attributi_distinti.csv") do (ogr2ogr -f "ESRI Shapefile" "C:\temp\output_%a.shp" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" nomeschema.nome_tabella -where "nomecampo = '%a'")`
+`for /f "skip=1 usebackq tokens=1 delims=," %a in ("C:\temp\lista_attributi_distinti.csv") do (ogr2ogr -f "ESRI Shapefile" "C:\temp\output_%a.shp" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" nomeschema.nome_tabella -where "nomecampo = '%a'")`  
+
+
+## GDAL --> gestione di dati raster  
+
+
+_CONVERTIRE RASTER ECW IN GEOTIFF_  
+::Trasforma una immagine raster in formato propietario ecw in un geotiff mantenendo più o meno la stessa dimensione del file, con compressione JPG e creazione del file world. Spazio colore è di tipo YCBCR e interlacciamento tipo Pixel.  
+`gdal_translate -a_srs EPSG:32632 -co COMPRESS=JPEG -co JPEG_QUALITY=75 -co TFW=YES -co INTERLEAVE=PIXEL -co PHOTOMETRIC=YCBCR -of GTiff  V:\II.3_Ortoimmagini_e_Fotogrammi\Ortofoto\ortofoto_agea_2012\RGB\019160_rgb.ecw E:\TEMP\conversione\RGB\019160_rgb.tif`
