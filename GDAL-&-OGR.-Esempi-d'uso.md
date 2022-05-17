@@ -111,6 +111,12 @@ _FOR IN DO - DA LAYER UNICO A SINGOLI FILE DISTINTI (PG2multishp)_
 ```for /f "skip=1 usebackq tokens=1 delims=," %a in ("C:\temp\lista_attributi_distinti.csv") do (ogr2ogr -f "ESRI Shapefile" "C:\temp\output_%a.shp" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" nomeschema.nome_tabella -where "nomecampo = '%a'")```  
 
 
+Proiezione di dati (passaggio da srs geografico a proiettato, in questo caso Lambert Conformal Conic)
+-
+ogr2ogr -f "ESRI Shapefile" -t_srs "+proj=lcc +lat_1=-5 +lat_2=-42
+ +lat_0=-32 +lon_0=-60 +x_0=0 +y_0=0 +ellps=aust_SA +units=m +no_defs"
+ nome_out.shp nome_in.shp
+
 ## GDAL --> gestione di dati raster  
 
 
