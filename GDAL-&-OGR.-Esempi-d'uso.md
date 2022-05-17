@@ -7,7 +7,10 @@ Chiunque può aggiungere, correggere, apportare modifiche e migliorare il _corpu
 Dato il fine didattico della raccolta, si raccomanda di descrivere e commentare il più possibile le soluzioni proposte.
 
 Si ringrazia per il contributo:
-*  _Simone Falceri_
+*  _Simone Falceri_.  
+*  _Simone Parmeggiani_. 
+*  _Stefano Campus_. 
+
 
 ## OGR --> gestione di dati vettoriali
 
