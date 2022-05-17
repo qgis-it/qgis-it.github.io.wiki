@@ -14,22 +14,34 @@ Si ringrazia per il contributo:
 Esempi di conversione
 
 _DA POSTGRESQL A SPATIALITE (1 LAYER)_  
-`ogr2ogr -f SQLITE "c:\temp\mio_db.sqlite" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" -sql "select * from table" -dsco SPATIALITE=YES -lco SPATIAL_INDEX=YES -lco LAUNDER=YES -lco GEOMETRY_NAME=geo -nln nome_tabella_uscita`
+```
+ogr2ogr -f SQLITE "c:\temp\mio_db.sqlite" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" -sql "select * from table" -dsco SPATIALITE=YES -lco SPATIAL_INDEX=YES -lco LAUNDER=YES -lco GEOMETRY_NAME=geo -nln nome_tabella_uscita
+```
 
 _DA POSTGRESQL A SPATIALITE (TUTTI I LAYER)_  
-`ogr2ogr --config PG_LIST_ALL_TABLES YES --config PG_SKIP_VIEWS NO -f SQLITE "c:\temp\mio_db.sqlite" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" -dsco SPATIALITE=YES -lco SPATIAL_INDEX=NO -lco LAUNDER=YES`
+```
+ogr2ogr --config PG_LIST_ALL_TABLES YES --config PG_SKIP_VIEWS NO -f SQLITE "c:\temp\mio_db.sqlite" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" -dsco SPATIALITE=YES -lco SPATIAL_INDEX=NO -lco LAUNDER=YES
+```
+
 
 _DA SPATIALITE A POSTGRESQL (1 LAYER)_  
-`ogr2ogr -f "PostgreSQL" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" "C:\temp\mio_db.sqlite" -append -sql "select * from table" -lco GEOMETRY_NAME=geo -nln nome_tabella_uscita`
+```
+ogr2ogr -f "PostgreSQL" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" "C:\temp\mio_db.sqlite" -append -sql "select * from table" -lco GEOMETRY_NAME=geo -nln nome_tabella_uscita
+```
 
 _DA SPATIALITE A POSTGRESQL (TUTTI I LAYER)_  
-`ogr2ogr --config SQLITE_LIST_ALL_TABLES YES -f "PostgreSQL" PG:"host=nomeserver port=5432 dbname=nomedatabase active_schema=nomeschema schemas=nomeschema user=nomeutente password=miachiave" "C:\temp\mio_db.sqlite" -overwrite -lco SCHEMA=nomeschema -lco GEOMETRY_NAME=geo -lco SPATIAL_INDEX=YES`
+```
+ogr2ogr --config SQLITE_LIST_ALL_TABLES YES -f "PostgreSQL" PG:"host=nomeserver port=5432 dbname=nomedatabase active_schema=nomeschema schemas=nomeschema user=nomeutente password=miachiave" "C:\temp\mio_db.sqlite" -overwrite -lco SCHEMA=nomeschema -lco GEOMETRY_NAME=geo -lco SPATIAL_INDEX=YES
+```
 
 _DA POSTGRESQL A POSTGRESQL (1 LAYER)_  
-`ogr2ogr -f "PostgreSQL" PG:"host=nomeserver_new port=5432 dbname=nomedatabase_new schemas=nomeschema_new user=nomeutente password=miachiave" PG:"host=nomeserver_old port=5432 dbname=nomedatabase_old schemas=nomeschema_old user=nomeutente password=miachiave" nome_tabella_ingresso -nln nome_tabella_uscita`
+```
+ogr2ogr -f "PostgreSQL" PG:"host=nomeserver_new port=5432 dbname=nomedatabase_new schemas=nomeschema_new user=nomeutente password=miachiave" PG:"host=nomeserver_old port=5432 dbname=nomedatabase_old schemas=nomeschema_old user=nomeutente password=miachiave" nome_tabella_ingresso -nln nome_tabella_uscita
+```
 
 _DA SPATIALITE A SPATIALITE (1 LAYER)_  
-`ogr2ogr -f SQLITE "c:\temp\db_uscita.sqlite" "c:\temp\db_ingresso.sqlite" -sql "select * from table" -dsco SPATIALITE=YES -lco SPATIAL_INDEX=YES -lco LAUNDER=YES -lco GEOMETRY_NAME=geo -nln nome_tabella_uscita`
+```
+ogr2ogr -f SQLITE "c:\temp\db_uscita.sqlite" "c:\temp\db_ingresso.sqlite" -sql "select * from table" -dsco SPATIALITE=YES -lco SPATIAL_INDEX=YES -lco LAUNDER=YES -lco GEOMETRY_NAME=geo -nln nome_tabella_uscita
 
 _DA SHP A DXF 3D_  
 `ogr2ogr -f DXF "c:\temp\3Doutput.dxf" "c:\temp\contour.shp" -zfield ELEV`
