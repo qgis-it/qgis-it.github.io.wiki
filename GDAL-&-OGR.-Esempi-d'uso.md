@@ -106,3 +106,21 @@ _FOR IN DO - DA LAYER UNICO A SINGOLI FILE DISTINTI (PG2multishp)_
 _CONVERTIRE RASTER ECW IN GEOTIFF_  
 ::Trasforma una immagine raster in formato propietario ecw in un geotiff mantenendo più o meno la stessa dimensione del file, con compressione JPG e creazione del file world. Spazio colore è di tipo YCbCr e interlacciamento tipo Pixel.   
 `gdal_translate -a_srs EPSG:32632 -co COMPRESS=JPEG -co JPEG_QUALITY=75 -co TFW=YES -co INTERLEAVE=PIXEL -co PHOTOMETRIC=YCBCR -of GTiff  C:\INPUT\input.ecw C:\OUTPUT\output.tif`
+
+
+_CREARE VIRTUAL RASTER_  
+::Creare un raster virtuale da file di testo con la lista dei dati da unire
+::STEP 1: Creare file di testo con la lista file da Windows: dalla windows shell spostarsi nella directory coi dati e lanciare il comando:
+```
+dir /b *.tif > filelist.txt
+```
+::STEP 2: creare virtual raster
+```
+gdalbuildvrt -input_file_list filelist.txt merged.vrt
+```
+_TRASFORMARE FILE VRT IN TIF_
+::trasfromare un file virtuale in formato GTiff
+```
+gdal_translate -of GTiff fileName.vrt fileName.tif -co COMPRESS=DEFLATE -co TILED=YES -co PREDICTOR=2
+```
+
