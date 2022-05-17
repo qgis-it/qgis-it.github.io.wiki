@@ -141,7 +141,7 @@ dir /b *.tif > filelist.txt
 gdalbuildvrt -input_file_list filelist.txt merged.vrt
 ```
 _TRASFORMARE FILE VRT IN TIF_
-::trasfromare un file virtuale in formato GTiff
+:: trasformare un file virtuale in formato GTiff
 ```
 gdal_translate -of GTiff fileName.vrt fileName.tif -co COMPRESS=DEFLATE -co TILED=YES -co PREDICTOR=2
 ```
