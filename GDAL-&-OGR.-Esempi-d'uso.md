@@ -63,7 +63,7 @@ _DA POSTGRESQL A GEOJSON (1 LAYER)_
 _DA SHP MULTIPOLYGON A POSTGRESQL_  
 ```ogr2ogr -f "PostgreSQL" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" "C:\temp\multipoligoni.shp" -overwrite -lco GEOMETRY_NAME=geo -nlt PROMOTE_TO_MULTI -nln nome_tabella_uscita```
 
-_DA SHP A MYSQL_ (NOTA: Se hai una installazione vergine di MySQL senza geometry_column e senza spatial_ref_sys_stable, vengono create in automatico)
+_DA SHP A MYSQL (NOTA: Se MySQL non ha geometry_column e spatial_ref_sys_table, vengono create in automatico)_  
 ```ogr2ogr -f "MySQL" MYSQL:"mydb,host=myhost,user=mylogin,password=mypassword,port=3306" -nln "out_name" -a_srs "EPSG:4326" path/to/my_shape.shp```
 
 _DA ZIPSHP A SPATIALITE_  
