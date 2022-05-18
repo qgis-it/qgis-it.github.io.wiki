@@ -51,6 +51,9 @@ _DA SHP A DXF 3D_
 _DA MDB A SPATIALITE_  
 ```ogr2ogr -f SQLITE "c:\temp\test.sqlite" "c:\temp\official.mdb" -overwrite -dsco SPATIALITE=YES -lco LAUNDER=YES```
 
+_DA DBF A POSTGRES_  
+```ogr2ogr -f "PostgreSQL" PG:"host=myserver user=myusername dbname=mydbname password=mypassword" sometable.dbf -nln "nometabella"```
+
 _DA SPATIALITE A KML (1 LAYER)_  
 ```ogr2ogr -f KML -mapFieldType Integer64=Integer "c:\temp\layer.kml" "c:\temp\mio_db.sqlite" -sql "select * from table" -dsco NameField=nomecampo -nln nome_tabella_uscita```
 
