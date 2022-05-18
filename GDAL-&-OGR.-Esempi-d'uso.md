@@ -9,7 +9,8 @@ Dato il fine didattico della raccolta, si raccomanda di descrivere e commentare 
 Si ringrazia per il contributo:
 *  _Simone Falceri_.  
 *  _Simone Parmeggiani_. 
-*  _Stefano Campus_. 
+*  _Stefano Campus_.
+*  _Salvatore Fiandaca_
 
 
 ## OGR --> gestione di dati vettoriali
@@ -127,6 +128,21 @@ Esempi di proiezione di dati (le stringhe proj possono essere ricercate su https
 _DA SHP CON SRS GEOGRAFICO A SHP CON SRS PROIETTATO (IN QUESTO CASO SOUTH AMERICAN LAMBERT CONFORMAL CONIC)
 
 ```ogr2ogr -f "ESRI Shapefile" -t_srs "+proj=lcc +lat_1=-5 +lat_2=-42 +lat_0=-32 +lon_0=-60 +x_0=0 +y_0=0 +ellps=aust_SA +units=m +no_defs" nome_out.shp nome_in.shp```
+
+Esempi aggiornamento attributi
+
+Aggiornare un attributo di uno shapefile
+
+```
+ogrinfo -dialect SQLite -sql "UPDATE nomeshp SET data1='xx' WHERE data2='yyy'" nomeshp.shp 
+```
+
+Aggiornare attributo di molti shapefile presenti in una cartella (OSGeo4W shell)
+
+```
+FOR %f in (*.shp) do (ogrinfo -dialect SQLite -sql "UPDATE %~nf SET data1='xx' WHERE data2='yyy'" %f)
+```
+
 
 ## GDAL --> gestione di dati raster  
 
