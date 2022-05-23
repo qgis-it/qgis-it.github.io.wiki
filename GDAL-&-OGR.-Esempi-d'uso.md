@@ -15,7 +15,7 @@ Si ringrazia per il contributo:
 
 ## OGR --> gestione di dati vettoriali
 
-Esempi di conversione
+**Esempi di conversione**
 
 _DA POSTGRESQL A SPATIALITE (1 LAYER)_  
 ```
@@ -121,23 +121,21 @@ _FOR IN DO - DA LAYER UNICO A SINGOLI FILE DISTINTI (PG2multishp)_
 ```for /f "skip=1 usebackq tokens=1 delims=," %a in ("C:\temp\lista_attributi_distinti.csv") do (ogr2ogr -f "ESRI Shapefile" "C:\temp\output_%a.shp" PG:"host=nomeserver port=5432 dbname=nomedatabase schemas=nomeschema user=nomeutente password=miachiave" nomeschema.nome_tabella -where "nomecampo = '%a'")```  
 
 
+**Esempi di proiezione di dati (le stringhe proj possono essere ricercate su https://spatialreference.org)**
 
-
-Esempi di proiezione di dati (le stringhe proj possono essere ricercate su https://spatialreference.org)
-
-_DA SHP CON SRS GEOGRAFICO A SHP CON SRS PROIETTATO (IN QUESTO CASO SOUTH AMERICAN LAMBERT CONFORMAL CONIC)
+_DA SHP CON SRS GEOGRAFICO A SHP CON SRS PROIETTATO (IN QUESTO CASO SOUTH AMERICAN LAMBERT CONFORMAL CONIC)_
 
 ```ogr2ogr -f "ESRI Shapefile" -t_srs "+proj=lcc +lat_1=-5 +lat_2=-42 +lat_0=-32 +lon_0=-60 +x_0=0 +y_0=0 +ellps=aust_SA +units=m +no_defs" nome_out.shp nome_in.shp```
 
-Esempi aggiornamento attributi
+**Esempi aggiornamento attributi**
 
-Aggiornare un attributo di uno shapefile
+_AGGIORNARE UN ATTRIBUTO DI UNO SHAPEFILE_  
 
 ```
 ogrinfo -dialect SQLite -sql "UPDATE nomeshp SET data1='xx' WHERE data2='yyy'" nomeshp.shp 
 ```
 
-Aggiornare attributo di molti shapefile presenti in una cartella (OSGeo4W shell)
+_AGGIORNARE UN ATTRIBUTO DI MOLTI SHAPEFILE PRESENTI IN UNA CARTELLA (OSGeo4W shell)_  
 
 ```
 FOR %f in (*.shp) do (ogrinfo -dialect SQLite -sql "UPDATE %~nf SET data1='xx' WHERE data2='yyy'" %f)
