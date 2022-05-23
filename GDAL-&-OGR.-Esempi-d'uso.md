@@ -151,7 +151,7 @@ _CONVERTIRE RASTER ECW IN GEOTIFF_
 
 
 _CREARE VIRTUAL RASTER_  
-::Creare un raster virtuale da file di testo con la lista dei dati da unire 
+::Creare un raster virtuale da file di testo con la lista dei dati da unire  
 ::STEP 1: Creare file di testo con la lista file da Windows: dalla windows shell spostarsi nella directory coi dati e lanciare il comando:
 ```
 dir /b *.tif > filelist.txt  
